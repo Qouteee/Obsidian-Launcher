@@ -46,7 +46,7 @@ New versions appear in Obsidian by themselves. It installs them only when you ag
 | | |
 |---|---|
 | **Continue watching** | Unfinished films and shows from your apps, Stremio and Nuvio, with the time they end |
-| **Control Panel** | Switch, close and hide apps, volume, notifications and quick settings, over any app |
+| **Control Panel** | Switch, close and hide apps, weather, headlines with live news, volume, notifications and quick settings, over any app |
 | **Your look** | Ten themes, a Theme Studio, 25 wallpapers, your own photos, GIFs and videos, pictures from Reddit |
 | **Widgets** | Weather, news, now playing, calendar, notes, sports with cricket, prayer times and more |
 | **Search** | Apps, settings, films and shows, and where to watch them |

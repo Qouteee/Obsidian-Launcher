@@ -4,7 +4,7 @@ Everything in detail. For a short look and the download, see the [front page](RE
 
 ## Control Panel
 
-Hold HOME in any app. Settings can change this to hold BACK or a spare button. A slim panel opens in the upper right corner. The small button beside its date moves it to the left, middle, top or bottom, and so does Settings, **Control Panel**, **Position**. **Running**, **All apps** and **Alerts** open their list inside the panel, in the place of the folders, and BACK brings the folders back.
+Hold HOME in any app. Settings can change this to hold BACK or a spare button. A slim panel opens in the upper right corner. The small button beside its date moves it to the left, middle, top or bottom, and so does Settings, **Control Panel**, **Position**. While something plays, the note button beside it hides the title and its buttons, and shows them again. **Running**, **All apps** and **Alerts** open their list inside the panel, in the place of the folders, and BACK brings the folders back.
 
 | Do this | To |
 |---|---|
@@ -23,9 +23,9 @@ Closing uses Android's own Force stop. The app stays off, including its notifica
 
 **Close apps at once** (Settings, **CleanYourTV**) makes that take a moment instead of a few seconds. Switch on USB debugging, choose **Close apps at once**, tick **Always allow** and choose **Allow**. Obsidian then uses Android's debugging connection inside the box, and switches debugging off again if it was off before. Android forgets the permission after a week without use and then has to ask again. Without this, Obsidian works Android's own page behind the Control Panel. You can keep using the panel meanwhile, and an app you choose opens as soon as closing is done.
 
-## Remote buttons
+## Button Remapper
 
-Settings, **Remote control**, **Remote buttons**. Choose **Change a button**, press the button, then pick what a press, hold, double press and triple press should do. A button can have a different job in one app. The line at the bottom shows the name of each button you press.
+Settings, **Remote control**, **Button Remapper**. Choose **Change a button**, press the button, then pick what a press, hold, double press and triple press should do. A button can have a different job in one app. The line at the bottom shows the name of each button you press.
 
 | Buttons | What is possible |
 |---|---|

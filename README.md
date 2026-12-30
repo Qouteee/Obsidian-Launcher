@@ -50,7 +50,7 @@ New versions appear in Obsidian by themselves. It installs them only when you ag
 | **Your look** | Ten themes, a Theme Studio, 25 wallpapers, your own photos, GIFs and videos, pictures from Reddit |
 | **Widgets** | Weather, news, now playing, calendar, notes, sports with cricket, prayer times and more |
 | **Search** | Apps, settings, films and shows, and where to watch them |
-| **Remote buttons** | Give a press, hold, double or triple press a job of its own |
+| **Button Remapper** | Give a press, hold, double or triple press a job of its own |
 | **Private** | Hidden apps behind a PIN, locks for single apps, up to three profiles |
 | **CleanYourTV** | Switch off system apps you don't need, and switch them on again |
 | **From your phone** | Scan a code to show photos and videos, type, or save a backup |

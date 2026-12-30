@@ -25,7 +25,7 @@ Closing uses Android's own Force stop. The app stays off, including its notifica
 
 ## Button Remapper
 
-Settings, **Remote control**, **Button Remapper**. Choose **Change a button**, press the button, then pick what a press, hold, double press and triple press should do. A button can have a different job in one app. The line at the bottom shows the name of each button you press.
+Settings, **Remote control**, **Button Remapper**, or **Device** in the Control Panel. Choose **Change a button**, press the button, then pick what a press, hold, double press and triple press should do. A button can have a different job in one app. The line at the bottom shows the name of each button you press.
 
 | Buttons | What is possible |
 |---|---|

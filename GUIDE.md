@@ -105,7 +105,7 @@ Settings, **Continue watching**. Stremio and Nuvio show a code to confirm on you
 
 ## Weak devices
 
-On a box with little memory Obsidian uses smaller pictures and fewer effects by itself. Settings, **Performance**, **Best for this device** sets everything at once. A still wallpaper needs the least: it is drawn once, and the video decoder is let go. A moving one rests behind menus and the Control Panel, and after two minutes without a press. **Rest the wallpaper** changes that.
+On a box with little memory Obsidian uses smaller pictures and fewer effects by itself. Settings, **Performance**, **Best for this device** sets everything at once. A still wallpaper needs the least: it is drawn once, and the video decoder is let go. A moving one rests behind menus and the Control Panel, and after two minutes without a press. **Rest the wallpaper** changes that. After an update Android runs any app more slowly until it has prepared it, often days later. If closing apps at once is set up, Obsidian does that by itself about half a minute after its first start and restarts unseen, while you are in another app or the TV is off. Otherwise, **Prepare Obsidian for this box** does it with a press.
 
 ## Updates
 

@@ -13,7 +13,7 @@ Hold HOME in any app. Settings can change this to hold BACK or a spare button. A
 | Right, then the eye | Hide the app at once, or show it again. The first time you make the PIN |
 | **All apps**, then **Hidden** at the top | Asks for the PIN, then shows the hidden apps. BACK returns to all apps |
 | **Alerts**, then ✕ or hold OK | Clear one notification. **Clear all** clears every one. Android lets no app end the fixed notice of another, so that one only leaves this list |
-| **Quick**, **Look**, **Device**, **Power** | Four small folders in one row. OK opens one, and its icons grow into four tiles below. OK on it again or BACK closes it, and another folder swaps it. Settings chooses the tiles |
+| **Quick**, **Look**, **Device**, **Power** | Four small folders in one row, each with its name above its icons. OK opens one, and the icons grow into four tiles. OK on it again or BACK closes it, and another folder swaps it. Settings chooses the tiles |
 | **Settings**, in Quick | Choose between Obsidian's settings and Android's |
 | Close all | Fully close every open app. Built-in services such as the phone remote keep running |
 

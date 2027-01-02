@@ -51,6 +51,7 @@ Settings, **Remote control**, **Button Remapper**, or **Device** in the Control 
 - **Updates** from this project's releases.
 - **Profiles**: up to three, each with its own theme, layout, widgets, history and buttons. Optional PIN, also for single apps.
 - **Phone page**: scan a code to present photos, videos and web pages, add wallpapers, type, or save a backup.
+- **AI upscaling** on boxes with an Amlogic chip that has it, such as the Onn 4K Pro (2026): Settings → System. Off, Low, Medium or High. Only the chip maker's own hidden page can switch it, so Obsidian opens that page and presses it there, which needs remote access. Without it, the page opens and you press yourself.
 - **Screensaver**, sleep timer, keep the screen on, notifications, backup and restore.
 
 ## Permissions

@@ -101,7 +101,7 @@ The package list comes from [CleanYourTV](https://github.com/Gathin23/cleanyourt
 
 ## Library
 
-Settings, **Continue watching**. Stremio and Nuvio show a code to confirm on your phone, so your password is never typed on the TV. Obsidian only reads the account. What you started appears on home under Recent. Videos of a minute or more in YouTube apps such as TizenTube appear too. When the app gives no picture, Obsidian asks YouTube for one by the name. **Look up missing pictures** turns that off. Sign-in keys stay on the TV and are left out of backups.
+Settings, **Continue watching**. Stremio and Nuvio show a code to confirm on your phone, so your password is never typed on the TV. Obsidian only reads the account. What you started appears on home under Recent, the three newest titles of each app. Videos of a minute or more in YouTube apps such as TizenTube appear too. When the app gives no picture, Obsidian asks YouTube for one by the name. **Look up missing pictures** turns that off. Sign-in keys stay on the TV and are left out of backups.
 
 ## Weak devices
 

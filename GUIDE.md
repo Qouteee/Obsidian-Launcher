@@ -41,6 +41,7 @@ Settings, **Remote control**, **Button Remapper**, or **Device** in the Control 
 ## What is in it
 
 - **Home**: a big tile only for what you are watching or watched in the last week, a dock whose apps grow under the highlight and leave the tiles above, glass that carries colour (seven sets in Theme Studio, and a switch for the dock), clock, timeline with temperatures and rain, recent apps and unfinished titles, favourites and folders as rows, three tile layouts, four dock styles.
+- **Stage**: a second way to arrange home, in Settings → Home screen → Layout. The film or video you select fills the screen with its picture, with its name written large above small tiles and the dock. Apps show your own wallpaper.
 - **Widgets**: weather, news, now playing, calendar, notes, system, popular films and shows, your library, sports with cricket, prayer times, Bible verse.
 - **Search**: apps, settings, TV inputs, films and shows, with where to watch them. Type with the remote, a keyboard, your voice or your phone.
 - **Look**: ten themes, Theme Studio, 25 wallpapers (dark, light, metal, space and more; best size for your own: 1920 × 1080), your own photos, GIFs and videos, pictures from Reddit, favourites, rotation.

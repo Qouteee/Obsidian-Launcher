@@ -14,7 +14,7 @@ No root. No ads. No computer needed.
 
 </div>
 
-Obsidian replaces the home screen of your TV box. What you were watching comes first, your apps sit in one dock, and a **Control Panel** opens on top of any app to switch apps, close them, or change a setting. It is an **18 MB** download, uses **about 55 MB of memory** plus graphics, takes next to **no processor time** behind another app, and speaks **11 languages**. It runs on **Android 9 and newer**, and was made with the Onn 4K Pro in mind.
+Obsidian replaces the home screen of your TV box. What you were watching comes first, your apps sit in one dock, and a **Control Panel** opens on top of any app to switch apps, close them, or change a setting. It is an **18 MB** download, uses **about 50 MB of memory** plus graphics, takes next to **no processor time** behind another app, and speaks **11 languages**. It runs on **Android 9 and newer**, and was made with the Onn 4K Pro in mind.
 
 [Features](#features) · [Memory and speed](#memory-and-speed) · [Screenshots](#screenshots) · [Requirements](#requirements) · [Install](#install) · [Limits](#what-it-cant-do) · [Privacy](#privacy) · [Guide](#documentation) · [Questions](#questions) · [Licence](#licence)
 
@@ -111,7 +111,7 @@ Scan the code on the TV. Nothing needs to be installed on the phone, and the pag
 
 ### System
 
-- **AI upscaling** on boxes with an Amlogic chip that has it, such as the Onn 4K Pro (2026): Off, Low, Medium or High. Google TV hides this switch.
+- **AI upscaling** on boxes with an Amlogic chip that has it, such as the Onn 4K Pro (2026): Off, Low, Medium or High. Google TV hides this switch, and not every TV has it. Obsidian can show what it found on yours.
 - **Private DNS** with AdGuard, Cloudflare, Quad9 or your own, tested before it is switched on.
 - **Screensaver** with your wallpapers, your own files, Reddit or plain black, with clock and weather.
 - **Keep the screen on**, **Quiet** (Android's Do not disturb) and restart.
@@ -122,13 +122,13 @@ Scan the code on the TV. Nothing needs to be installed on the phone, and the pag
 
 ## Memory and speed
 
-Measured with version 0.7.56:
+Measured with version 0.7.57:
 
 | | Memory | Processor, share of one core |
 |---|---:|---:|
-| Home screen, nobody pressing anything | 54–56 MB | 0.3 % |
-| Behind another app | 52–58 MB | 0–0.1 % |
-| Control Panel open over an app | 58 MB | 2.3 % |
+| Home screen, nobody pressing anything | 49–55 MB | 0.4 % |
+| Behind another app | 48–49 MB | 0–0.8 % |
+| Control Panel open over an app | 53–56 MB | 2.5–6.7 % |
 | Download | 18 MB | |
 
 <sub>Measured on an Android 12 TV emulator with 2 GB of memory, over 20 seconds each, with a still wallpaper and without internet. The memory is Android's own count for the app (PSS). On a real box, memory for graphics comes on top, and a moving wallpaper needs more of everything. The System widget and the Control Panel show how much memory your whole box is using.</sub>
@@ -137,6 +137,7 @@ How it stays light:
 
 - **Nothing moves that you can't see.** Wallpapers and effects stop behind other apps and while the TV sleeps, and rest after two minutes without a press.
 - **A still wallpaper is drawn once.** The video decoder is let go, and other apps can use it.
+- **Memory goes back.** Android keeps the full-size originals of icons and banners. Obsidian lets them go, and after a minute behind another app it gives back its graphics memory too.
 - **News, weather and live channels load only while you look at them.** Weather updates every 15 minutes while it can be seen.
 - **Small boxes get less to do.** Obsidian notices little memory by itself and uses smaller pictures and fewer effects. Settings, **Performance** lets you choose.
 - **Clean up** ends what other apps do in the background. The app on screen and what plays stay.

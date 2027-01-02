@@ -41,7 +41,7 @@ Hold **HOME** and a slim panel opens. Your app stays where it is, and BACK retur
 - **Alerts**: your notifications. Clear one, or all.
 - **Quick, Look, Device, Power**: four folders with up to four tiles each, such as Weather, Search, Next theme, Network, Audio, Clean up, Button Remapper, Sleep, Sleep timer (15, 30, 60 or 90 minutes) and Restart. You choose the tiles.
 - **Weather**: the next hours and five days.
-- **News**: headlines you can unfold and read, and live channels (CityNews Vancouver, DW, France 24, Al Jazeera).
+- **News**: headlines you can unfold and read, and live channels (CityNews, DW, France 24, Al Jazeera).
 - **Now playing**: the title with its buttons, which you can also hide.
 - **Volume slider** while headphones or a speaker are connected to the box.
 - **Five positions**: right, left, middle, top or bottom.
